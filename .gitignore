@@ -1,0 +1,16 @@
+# Whitelist: only the Acero pipeline and repo metadata are tracked.
+# Data (PRISM .nc, watershed .gpkg), manuscript drafts (.docx), slides (.pptx),
+# the original notebook and the earlier verification/ and primary_pipeline_1mm/
+# folders and the local acero_pipeline_full_backup/ stay local.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/acero_pipeline/
+
+__pycache__/
+*.pyc
+.DS_Store
+*.docx
+*.nc
+*.gpkg

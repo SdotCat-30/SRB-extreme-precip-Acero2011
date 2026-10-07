@@ -1,0 +1,6 @@
+Scale,Mean_excess_mm,Trend_mm_dec,p,Significant
+Annual,11.45,1.11,0.0022,True
+DJF,10.39,1.13,0.0189,True
+MAM,9.44,0.83,0.1586,False
+JJA,11.68,1.17,0.0069,True
+SON,14.58,2.39,0.0097,True
